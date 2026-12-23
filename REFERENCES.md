@@ -1,0 +1,8 @@
+# References and application
+
+1. [Pakistan National Curriculum Council, Science (Grades IV–V)](https://ncc.gov.pk/SiteImage/Misc/files/Science%20Grade%20%28IV-V%29.pdf). Reference for the curriculum strands and practical inquiry topics. Confirm the edition and specific outcomes used by each participating school.
+2. [Federal Ministry of Education and Professional Training, Single National Curriculum General Science Grades IV–V](https://mofept.gov.pk/SiteImage/Misc/files/SNC%20General%20Science%204-5.pdf). Additional topic-level cross-reference for ecosystems, plant life, pollution and science inquiry.
+3. [UNESCO, Green school quality standard: Greening every learning environment](https://www.unesco.org/en/articles/green-school-quality-standard-greening-every-learning-environment). Informative reference for links between school governance, facilities, teaching and community engagement. The project makes no certification claim.
+4. [USDA Food and Nutrition Administration, Food Safety Tips for School Gardens](https://www.fna.usda.gov/fs/produce-safety/gardens). Informative reference for food safety considerations. Apply relevant school and local requirements.
+5. [Clemson Cooperative Extension, Rainwater Harvesting Systems Guidance for Schoolyard Applications](https://hgic.clemson.edu/factsheet/rainwater-harvesting-systems-guidance-for-schoolyard-applications/). Informative reference on schoolyard harvesting and access and maintenance considerations. Obtain local technical review for installations.
+6. [WUM Advisory Services, Climate-Resilient School Infrastructure Toolkit](https://github.com/WUM-AdvisoryServices/CRIT-Climate-Resilient-School-Infrastructure-Toolkit). Repository structure and project linkage.
