@@ -34,3 +34,7 @@ The companion [CRIT toolkit](https://github.com/WUM-AdvisoryServices/CRIT-Climat
 - [Status and pilot milestones](PROJECT_STATUS.md)
 - [Version history](CHANGELOG.md)
 - [Contributing and reporting issues](CONTRIBUTING.md)
+
+## Short training videos
+
+The clips cover a schoolyard science activity and a two-tray runoff demonstration. [Watch the two 36-second videos and read their transcripts](Videos/README.md).
