@@ -1,0 +1,8 @@
+indicator,period_end,numerator,denominator,value,unit,target,evidence,notes
+Zones commissioned,2027-06-22,3,3,3,zones,3,site-baseline.csv,One per school
+Lessons delivered,2027-06-22,24,24,24,lessons,24,lesson-log.csv,8 delivered per school
+Mean matched score gain,2027-06-22,36,15,2.4,points out of 12,2,learning-assessment.csv,15 of 16 baseline learners matched
+Original plants alive,2027-06-22,42,50,84,percent,80,plant-inventory.csv,Replacements excluded
+Schools with active waste practice,2027-06-22,3,3,3,schools,3,waste-monitoring.csv,Adult-verified sample routines
+Schools with documented access check,2027-06-22,3,3,3,schools,3,site-baseline.csv,One commissioned zone per school
+Signed maintenance handovers,2027-06-22,,,,schools,3,No synthetic sign-off record,Example of an unverified indicator

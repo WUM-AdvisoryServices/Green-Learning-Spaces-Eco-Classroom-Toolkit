@@ -1,0 +1,7 @@
+school_id,zone_id,visit_date,stage,usable_area_m2,measurement_method,distinct_plant_types,access_review_completed,zone_status,notes
+DEMO-01,Z1,2027-01-20,baseline,45,Taped sketch,1,yes,proposed,Synthetic example
+DEMO-02,Z1,2027-01-20,baseline,32,Taped sketch,2,yes,proposed,Synthetic example
+DEMO-03,Z1,2027-01-20,baseline,40,Taped sketch,3,yes,proposed,Synthetic example
+DEMO-01,Z1,2027-06-22,endline,45,Taped sketch,8,yes,commissioned,Synthetic example
+DEMO-02,Z1,2027-06-22,endline,32,Taped sketch,7,yes,commissioned,Synthetic example
+DEMO-03,Z1,2027-06-22,endline,40,Taped sketch,6,yes,commissioned,Synthetic example

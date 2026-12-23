@@ -1,0 +1,5 @@
+school_id,visit_date,permission_verified,critical_hazard_cleared,accessible_route_verified,maintenance_owner_assigned,waste_route_feasible,decision,follow_up,notes
+DEMO-01,2027-01-18,yes,yes,yes,yes,yes,approved,Confirm design,Synthetic example
+DEMO-02,2027-01-18,yes,yes,yes,yes,yes,approved,Confirm design,Synthetic example
+DEMO-03,2027-01-18,yes,yes,yes,yes,yes,approved,Confirm design,Synthetic example
+DEMO-04,2027-01-19,yes,no,no,yes,unknown,pending,Review drainage and accessible route,Synthetic example

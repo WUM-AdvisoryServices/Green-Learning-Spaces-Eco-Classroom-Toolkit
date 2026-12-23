@@ -1,0 +1,4 @@
+school_id,zone_id,cohort_id,plant_label,installed_date,observation_date,original_installed,original_alive,replacements_installed,notes
+DEMO-01,Z1,P01,Locally approved mixed planting,2027-03-15,2027-06-22,20,18,2,Illustrative cohort aggregate
+DEMO-02,Z1,P01,Locally approved mixed planting,2027-03-15,2027-06-22,15,12,1,Illustrative cohort aggregate
+DEMO-03,Z1,P01,Locally approved mixed planting,2027-03-15,2027-06-22,15,12,1,Illustrative cohort aggregate

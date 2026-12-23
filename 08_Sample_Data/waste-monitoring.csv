@@ -1,0 +1,4 @@
+school_id,visit_date,routine_type,status,onward_route_verified,verification_method,notes
+DEMO-01,2027-06-22,Reuse paper tray,active,yes,Adult observation and school log,Synthetic example
+DEMO-02,2027-06-22,Reduce disposable materials,active,not applicable,Adult observation and school log,Synthetic example
+DEMO-03,2027-06-22,Separate clean paper,active,yes,Adult observation and school log,Synthetic example

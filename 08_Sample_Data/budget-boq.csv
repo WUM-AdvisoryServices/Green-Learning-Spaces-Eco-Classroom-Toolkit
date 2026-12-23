@@ -1,0 +1,8 @@
+item_id,item_description,unit,quantity,unit_cost_pkr,line_tax_pkr,line_total_pkr,pricing_basis,status
+B01,Site preparation and learning stations,school,3,55000,0,165000,Illustrative planning allowance,unfunded scenario
+B02,Plants and approved growing supplies,school,3,30000,0,90000,Illustrative planning allowance,unfunded scenario
+B03,Teaching and demonstration materials,school,3,20000,0,60000,Illustrative planning allowance,unfunded scenario
+B04,Teacher orientation and coaching,session,2,35000,0,70000,Illustrative planning allowance,unfunded scenario
+B05,Travel and technical review,visit,6,15000,0,90000,Illustrative planning allowance,unfunded scenario
+B06,Monitoring reporting and coordination,lot,1,75000,0,75000,Illustrative planning allowance,unfunded scenario
+B07,Contingency,lot,1,55000,0,55000,Illustrative planning allowance,unfunded scenario
