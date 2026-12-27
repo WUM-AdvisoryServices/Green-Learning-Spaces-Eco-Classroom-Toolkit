@@ -38,3 +38,14 @@ The companion [CRIT toolkit](https://github.com/WUM-AdvisoryServices/CRIT-Climat
 ## Short training videos
 
 The clips cover a schoolyard science activity and a two-tray runoff demonstration. [Watch the two 36-second videos and read their transcripts](Videos/README.md).
+
+## Project relevancy and target population
+
+[![Planning relevancy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FGreen-Learning-Spaces-Eco-Classroom-Toolkit%2Fmain%2Fvisuals%2Fgenerated%2Frelevancy.json)](visuals/generated/assessment.md)
+[![Planned SDG alignment](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FGreen-Learning-Spaces-Eco-Classroom-Toolkit%2Fmain%2Fvisuals%2Fgenerated%2Fsdg.json)](visuals/project.json)
+
+![Planned target population by group. Planning categories and sources are in the demographic table.](visuals/generated/demographics.svg)
+
+[Demographic table and source](visuals/generated/demographics.md) · [Scoring and update guide](VISUALIZATION.md)
+
+Target groups and settings are planning assumptions pending field validation.

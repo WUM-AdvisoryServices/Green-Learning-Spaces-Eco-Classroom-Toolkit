@@ -1,0 +1,52 @@
+{
+  "project": "Green Learning Spaces & Eco-Classroom Initiative",
+  "audience": "Grades IV–V · proposed community schools in Punjab",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "Dates and local priority months await confirmation in the published planning material.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    4
+  ],
+  "demographics": {
+    "source": "README.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target groups",
+        "categories": [
+          {
+            "label": "Grade IV–V learners",
+            "percent": null
+          },
+          {
+            "label": "School heads and primary teachers",
+            "percent": null
+          },
+          {
+            "label": "School management committees and implementation partners",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Planned setting",
+        "categories": [
+          {
+            "label": "Three community schools in one proposed Punjab district",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
